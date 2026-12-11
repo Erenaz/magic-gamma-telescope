@@ -1,6 +1,6 @@
 # MAGIC Gamma Telescope · AI SCI 210
 
-**5–10 minute recording:** [Add recording link here]
+**Project recording:** [Download the final walkthrough (MOV, 109 MB)](https://github.com/Erenaz/magic-gamma-telescope/releases/download/final-recording/210.Final.mov)
 
 How many simulated gamma showers can we keep, and how many hadrons slip through? Open the [executed notebook](magic_classification.ipynb) to see the code, results, and plots.
 
